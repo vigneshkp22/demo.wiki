@@ -1,1 +1,3 @@
-Welcome to the demo wiki!
+KLETECH
+Sl.no|name|USN
+-----|----|---
